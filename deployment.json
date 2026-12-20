@@ -1,6 +1,6 @@
 {
   "environment": "production",
-  "sourceSha": "b50b00592965d344c37638495fa3b5b704fa066e",
-  "releaseId": "web-pr-611-bb3edea",
+  "sourceSha": "8bbd4f3f4336d0fc608a85a02e52398bf4ac6ec0",
+  "releaseId": "web-pr-614-aa23c2d",
   "supabaseProject": "risvynuxrvkbmiwwmpvu"
 }
